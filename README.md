@@ -115,10 +115,6 @@ class AbdirahmanMohamedYusuf:
 
 <br />
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=abdirahmancj1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdirahmancj1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=abdirahmancj1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
